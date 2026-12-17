@@ -28,6 +28,7 @@ export async function measureTPS(url: string, model: ModelInfo): Promise<number 
 
       const response = await fetchWithTimeout(`${url}/api/generate`, {
         method: 'POST',
+        redirect: 'error',
         headers: {
           'Content-Type': 'application/json',
         },
@@ -94,4 +95,4 @@ export async function measureTPS(url: string, model: ModelInfo): Promise<number 
     console.error('测量 TPS 失败:', error);
     return 0;
   }
-} 
+}

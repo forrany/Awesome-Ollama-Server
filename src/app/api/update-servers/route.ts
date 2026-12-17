@@ -1,29 +1,36 @@
-import { Redis } from '@upstash/redis'
-import { NextResponse } from 'next/server'
+import { createHash, timingSafeEqual } from 'node:crypto';
+import { Redis } from '@upstash/redis';
+import { NextResponse } from 'next/server';
+import { isAllowedServer } from '@/lib/allowed-servers';
+import { apiError, readJsonObject, serverNotAllowed } from '@/lib/api-request';
 
-const redis = new Redis({
-  url: process.env.UPSTASH_REDIS_URL!,
-  token: process.env.UPSTASH_REDIS_TOKEN!,
-})
+function tokenDigest(value: string) {
+  return createHash('sha256').update(value).digest();
+}
 
 export async function POST(request: Request) {
-  try {
-    const { server } = await request.json()
-    const encodedServer = encodeURIComponent(server)
-    
-    // 先检查服务器是否已存在
-    const exists = await redis.sismember('ollama:servers', encodedServer)
-    if (exists) {
-      console.log(`服务器已存在: ${server}`)
-      return NextResponse.json({ success: true, exists: true })
-    }
+  const token = process.env.ADMIN_TOKEN;
+  if (!token) return apiError('admin_unavailable', 503);
 
-    // 如果不存在，则添加
-    await redis.sadd('ollama:servers', encodedServer)
-    console.log(`新增服务器: ${server}`)
-    return NextResponse.json({ success: true, exists: false })
+  const suppliedToken = request.headers.get('x-admin-token') ?? '';
+  if (!timingSafeEqual(tokenDigest(token), tokenDigest(suppliedToken))) {
+    return apiError('unauthorized', 401);
+  }
+
+  const body = await readJsonObject(request);
+  if (body instanceof Response) return body;
+  const server = isAllowedServer(body.server);
+  if (!server.ok) return serverNotAllowed(server.reason);
+
+  try {
+    const redis = new Redis({
+      url: process.env.UPSTASH_REDIS_URL!,
+      token: process.env.UPSTASH_REDIS_TOKEN!,
+    });
+    const added = await redis.sadd('ollama:servers', encodeURIComponent(server.origin));
+    return NextResponse.json({ success: true, exists: added === 0 });
   } catch (error) {
-    console.error('更新服务器列表失败:', error)
-    return NextResponse.json({ error: 'Failed to update servers' }, { status: 500 })
+    console.error('更新服务器列表失败:', error);
+    return apiError('Failed to update servers', 500);
   }
 }

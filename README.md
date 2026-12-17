@@ -94,10 +94,12 @@ yarn start
 ### 检测服务
 
 1. 点击"检测服务"按钮
-2. 在弹出的对话框中输入 Ollama 服务地址（每行一个）
+2. 在弹出的对话框中输入已收录的 Ollama 服务地址（每行一个）
 3. 点击"开始检测"
 4. 等待检测完成，查看结果
 5. 可选择下载检测结果
+
+检测和模型测试 API 仅访问 `public/data.json` 中登记的服务 origin，以及部署时通过 `ALLOWED_EXTRA_SERVERS` 配置的逗号分隔 origin。服务器列表由站长在仓库中维护。管理接口 `POST /api/update-servers` 需要在服务端配置 `ADMIN_TOKEN`，并在请求的 `x-admin-token` 头中提供该令牌。请只配置可信的公网域名。
 
 ### 筛选和排序
 

@@ -94,10 +94,12 @@ yarn start
 ### Detect Services
 
 1. Click the "Service Detection" button
-2. Enter Ollama service addresses in the pop-up dialog (one per line)
+2. Enter listed Ollama service addresses in the pop-up dialog (one per line)
 3. Click "Start Detection"
 4. Wait for the detection to complete and view the results
 5. Option to download detection results
+
+Detection and model testing accept origins listed in `public/data.json` and any comma-separated origins configured in `ALLOWED_EXTRA_SERVERS`. Site maintainers manage the list in the repository. The `POST /api/update-servers` admin endpoint requires a server-side `ADMIN_TOKEN` supplied in the `x-admin-token` request header. Use trusted public hostnames in the allowlist.
 
 ### Filter and Sort
 

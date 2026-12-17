@@ -10,8 +10,8 @@
   },
   "detect": {
     "title": "检测 Ollama 服务",
-    "description": "请输入要检测的 Ollama 服务地址，每行一个地址。\n例如：http://localhost:11434",
-    "placeholder": "http://localhost:11434\nhttp://192.168.1.100:11434",
+    "description": "每行输入一个已收录的 Ollama 服务地址。服务器列表由站长在仓库中维护。",
+    "placeholder": "粘贴列表中的服务器地址",
     "cancel": "取消",
     "confirm": "开始检测",
     "newDetection": "新的检测",
@@ -19,6 +19,9 @@
     "download": "下载检测结果",
     "error": "检测失败",
     "success": "检测成功",
+    "serverNotAllowed": "仅支持检测已收录的服务器。",
+    "invalidServer": "请输入有效的公网 HTTP 或 HTTPS 服务地址。",
+    "requestFailed": "检测请求失败，请稍后重试。",
     "unavailable": "服务不可用",
     "fake": "伪装服务"
   },

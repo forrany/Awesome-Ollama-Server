@@ -49,9 +49,10 @@ export async function fetchWithTimeout(url: string, options: RequestInit = {}, t
 }
 
 // 检查服务可用性并获取模型列表
-export async function checkService(url: string): Promise<ModelInfo[] | null> {
+export async function checkService(url: string, options: Pick<RequestInit, 'redirect'> = {}): Promise<ModelInfo[] | null> {
   try {
     const response = await fetchWithTimeout(`${url}/api/tags`, {
+      ...options,
       method: 'GET',
       headers: {
         'Accept': 'application/json',
@@ -135,4 +136,4 @@ export function calculateTPS(data: { eval_count: number, eval_duration: number }
   
   // 如果没有这些字段，返回 0
   return 0;
-} 
+}

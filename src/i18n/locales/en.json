@@ -10,8 +10,8 @@
   },
   "detect": {
     "title": "Detect Ollama Services",
-    "description": "Please enter the Ollama service URLs to detect, one per line.\nExample: http://localhost:11434",
-    "placeholder": "http://localhost:11434\nhttp://192.168.1.100:11434",
+    "description": "Enter one listed Ollama server URL per line. Site maintainers update the list in the repository.",
+    "placeholder": "Paste a server URL from the list",
     "cancel": "Cancel",
     "confirm": "Start Detection",
     "newDetection": "New Detection",
@@ -19,6 +19,9 @@
     "download": "Download Results",
     "error": "Detection Failed",
     "success": "Detection Success",
+    "serverNotAllowed": "Detection is available only for listed servers.",
+    "invalidServer": "Enter a valid public HTTP or HTTPS server URL.",
+    "requestFailed": "The detection request failed. Try again later.",
     "unavailable": "Service Unavailable",
     "fake": "Fake Service"
   },

@@ -65,6 +65,7 @@ export default function Home() {
 
   const handleDetect = async (urls: string[]): Promise<void> => {
     try {
+      setDetectedResults([]);
       setDetectingServices(new Set(urls));
       
       for (const url of urls) {
@@ -84,13 +85,15 @@ export default function Home() {
               models: [],
               tps: 0,
               lastUpdate: new Date().toISOString(),
-              status: 'error'
+              status: 'error',
+              detectError: response.status === 403 ? 'serverNotAllowed' :
+                response.status === 400 ? 'invalidServer' : 'requestFailed'
             }]);
             continue;
           }
 
           const result = await response.json();
-          setDetectedResults(prev => [...prev, result]);
+          setDetectedResults(prev => [...prev, { ...result, server: url }]);
 
         } catch (error) {
           console.error(`检测出错: ${url}`, error);
@@ -99,7 +102,8 @@ export default function Home() {
             models: [],
             tps: 0,
             lastUpdate: new Date().toISOString(),
-            status: 'error'
+            status: 'error',
+            detectError: 'requestFailed'
           }]);
         } finally {
           setDetectingServices(prev => {

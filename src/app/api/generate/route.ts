@@ -1,14 +1,27 @@
-import { NextResponse } from 'next/server';
+import { isAllowedServer } from '@/lib/allowed-servers';
+import { apiError, readJsonObject, serverNotAllowed } from '@/lib/api-request';
 
 export const maxDuration = 50; // 设置最大执行时间为 50 秒
 
 export async function POST(request: Request) {
-  const encoder = new TextEncoder();
-  const { server, model, prompt } = await request.json();
+  const body = await readJsonObject(request);
+  if (body instanceof Response) return body;
+  const { model, prompt } = body;
+  const server = isAllowedServer(body.server);
+  if (!server.ok) return serverNotAllowed(server.reason);
+  if (typeof model !== 'string' || !model.trim() || model.length > 120) {
+    return apiError('invalid_model', 400);
+  }
+  if (typeof prompt !== 'string' || !prompt.trim() || prompt.length > 2000) {
+    return apiError('invalid_prompt', 400);
+  }
 
+  const encoder = new TextEncoder();
   try {
-    const response = await fetch(`${server}/api/generate`, {
+    const response = await fetch(`${server.origin}/api/generate`, {
       method: 'POST',
+      redirect: 'error',
+      signal: AbortSignal.timeout(30_000),
       headers: {
         'Content-Type': 'application/json',
       },
@@ -23,8 +36,9 @@ export async function POST(request: Request) {
       }),
     });
 
-    if (!response.ok) {
-      return NextResponse.json({ error: 'Generation failed' }, { status: response.status });
+    if (!response.ok || !response.body) {
+      await response.body?.cancel();
+      return apiError('Generation failed', 502);
     }
 
     // 创建转换流来处理数据
@@ -67,14 +81,9 @@ export async function POST(request: Request) {
     });
 
     // 将响应通过转换流处理
-    const readableStream = response.body?.pipeThrough(transformStream);
-    if (!readableStream) {
-      return NextResponse.json({ error: 'No response body' }, { status: 500 });
-    }
-
-    return new Response(readableStream);
+    return new Response(response.body.pipeThrough(transformStream));
   } catch (error) {
     console.error('生成错误:', error);
-    return NextResponse.json({ error: 'Generation failed' }, { status: 500 });
+    return apiError('Generation failed', 502);
   }
-} 
+}

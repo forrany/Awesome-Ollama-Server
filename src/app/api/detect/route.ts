@@ -1,22 +1,22 @@
 import { NextResponse } from 'next/server';
 import { checkService, measureTPS } from '@/lib/detect';
+import { isAllowedServer } from '@/lib/allowed-servers';
+import { readJsonObject, serverNotAllowed } from '@/lib/api-request';
 
 export const maxDuration = 50; // 设置最大执行时间为 50 秒
 
 export async function POST(request: Request) {
-  let url = '';
-  try {
-    const { url: requestUrl } = await request.json();
-    url = requestUrl;
-    
-    if (!url) {
-      return NextResponse.json({ error: 'URL is required' }, { status: 400 });
-    }
+  const body = await readJsonObject(request);
+  if (body instanceof Response) return body;
+  const server = isAllowedServer(body.url);
+  if (!server.ok) return serverNotAllowed(server.reason);
+  const url = server.origin;
 
+  try {
     console.log('检测服务:', url);
 
     // 检查服务并获取可用模型
-    const models = await checkService(url);
+    const models = await checkService(url, { redirect: 'error' });
     
     // 如果服务不可用，返回空结果
     if (!models) {
