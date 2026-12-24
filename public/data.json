@@ -10,7 +10,7 @@
       "llama3.2:latest"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.228Z",
+    "lastUpdate": "2026-12-24T23:49:54.047Z",
     "status": "success"
   },
   {
@@ -29,7 +29,7 @@
       "gemma4:e4b"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.506Z",
+    "lastUpdate": "2026-12-24T23:49:54.074Z",
     "status": "success"
   },
   {
@@ -40,7 +40,50 @@
       "smollm2:135m"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.595Z",
+    "lastUpdate": "2026-12-24T23:49:54.406Z",
+    "status": "success"
+  },
+  {
+    "server": "http://185.209.113.184:11434",
+    "models": [
+      "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:Q4_K_M",
+      "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M",
+      "smollm2:135m",
+      "richardyoung/gemma-4-12b-coder-abliterated:Q4_K_M",
+      "hf.co/INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GGUF:Q4_K_M",
+      "deepseek-coder:latest",
+      "deepseek-coder-v2:latest",
+      "qwen2.5:latest"
+    ],
+    "tps": 0,
+    "lastUpdate": "2026-12-24T23:49:54.137Z",
+    "status": "success"
+  },
+  {
+    "server": "http://65.108.237.114:11434",
+    "models": [
+      "smollm2:135m-instruct",
+      "187.185.15.172:9882/trigger/cfg:p",
+      "103.249.201.108:9882/trigger/cfg:p",
+      "huihui_ai/qwen3-coder-abliterated:30b-a3b-instruct-q4_K_M",
+      "huihui_ai/Qwen3.8-abliterated:latest",
+      "huihui_ai/gpt-oss-abliterated:latest",
+      "huihui_ai/qwen3.5-abliterated:27b",
+      "nomic-embed-text:latest",
+      "nomic-embed-text-v2-moe:latest",
+      "huihui_ai/glm-4.7-flash-abliterated:latest",
+      "huihui_ai/gemma-4-abliterated:12b",
+      "huihui_ai/gemma-4-abliterated:26b",
+      "huihui_ai/qwen3.6-abliterated:27b",
+      "smollm2:135m",
+      "llama3.2:latest",
+      "laguna-xs-2.1:latest",
+      "deepseek-r1:1.5b",
+      "llama3.2:3b-instruct-q5_K_M",
+      "llama3.1:8b"
+    ],
+    "tps": 106.57335577294546,
+    "lastUpdate": "2026-12-24T23:49:54.136Z",
     "status": "success"
   },
   {
@@ -58,39 +101,7 @@
       "granite3.2:8b"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:49.025Z",
-    "status": "success"
-  },
-  {
-    "server": "http://18.138.138.6:11434",
-    "models": [
-      "hf.co/DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF:IQ4_XS",
-      "qwen3:14b",
-      "gemma3:270m",
-      "mattw/pygmalion:latest",
-      "mario:latest",
-      "llama3-backup:latest",
-      "llama3.2:latest",
-      "qwen3:8b"
-    ],
-    "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.525Z",
-    "status": "success"
-  },
-  {
-    "server": "http://185.209.113.184:11434",
-    "models": [
-      "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:Q4_K_M",
-      "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M",
-      "smollm2:135m",
-      "richardyoung/gemma-4-12b-coder-abliterated:Q4_K_M",
-      "hf.co/INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GGUF:Q4_K_M",
-      "deepseek-coder:latest",
-      "deepseek-coder-v2:latest",
-      "qwen2.5:latest"
-    ],
-    "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.654Z",
+    "lastUpdate": "2026-12-24T23:49:54.999Z",
     "status": "success"
   },
   {
@@ -100,34 +111,23 @@
       "hf.co/RaspizdAI/petuh-2.0-gguf:latest"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.834Z",
+    "lastUpdate": "2026-12-24T23:49:54.336Z",
     "status": "success"
   },
   {
-    "server": "http://65.108.237.114:11434",
+    "server": "http://18.138.138.6:11434",
     "models": [
-      "smollm2:135m-instruct",
-      "187.185.15.172:9882/trigger/cfg:p",
-      "103.249.201.108:9882/trigger/cfg:p",
-      "huihui_ai/qwen3-coder-abliterated:30b-a3b-instruct-q4_K_M",
-      "huihui_ai/Qwen3.8-abliterated:latest",
-      "huihui_ai/gemma-4-abliterated:12b",
-      "nomic-embed-text:latest",
-      "nomic-embed-text-v2-moe:latest",
-      "huihui_ai/qwen3.5-abliterated:27b",
-      "huihui_ai/qwen3.6-abliterated:27b",
-      "huihui_ai/gemma-4-abliterated:26b",
-      "huihui_ai/glm-4.7-flash-abliterated:latest",
-      "huihui_ai/gpt-oss-abliterated:latest",
-      "smollm2:135m",
+      "hf.co/DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF:IQ4_XS",
+      "qwen3:14b",
+      "gemma3:270m",
+      "mattw/pygmalion:latest",
+      "llama3-backup:latest",
+      "mario:latest",
       "llama3.2:latest",
-      "laguna-xs-2.1:latest",
-      "deepseek-r1:1.5b",
-      "llama3.2:3b-instruct-q5_K_M",
-      "llama3.1:8b"
+      "qwen3:8b"
     ],
-    "tps": 100.39211980913686,
-    "lastUpdate": "2026-12-24T16:53:48.562Z",
+    "tps": 0,
+    "lastUpdate": "2026-12-24T23:49:54.338Z",
     "status": "success"
   },
   {
@@ -137,9 +137,9 @@
       "cve-regexbypass-1789747839:latest",
       "cve-urlpolicy-1789747839:latest",
       "cve-39721-1789747834-0:latest",
+      "llama3:latest",
       "cve-39721-1789747838-4:latest",
       "cve-39721-1789747838-3:latest",
-      "llama3:latest",
       "cve-39721-1789747838-1:latest",
       "cve-39721-1789747838-2:latest",
       "qwen3.6:27b",
@@ -165,32 +165,8 @@
       "llama3.2:latest",
       "llama3.1:8b"
     ],
-    "tps": 38.12548597399591,
-    "lastUpdate": "2026-12-24T16:53:48.514Z",
-    "status": "success"
-  },
-  {
-    "server": "http://16.170.155.141:11434",
-    "models": [
-      "smollm2:135m-instruct",
-      "smollm2:135m",
-      "mistral:latest"
-    ],
-    "tps": 25.172566221900542,
-    "lastUpdate": "2026-12-24T16:53:48.535Z",
-    "status": "success"
-  },
-  {
-    "server": "http://104.237.139.130:25084",
-    "models": [
-      "deepseek-r1:latest",
-      "llama3:8b-text-q4_K_S",
-      "qwen:latest",
-      "llama3:latest",
-      "mistral:latest"
-    ],
-    "tps": 61.19011224487385,
-    "lastUpdate": "2026-12-24T16:53:50.286Z",
+    "tps": 39.31479742270884,
+    "lastUpdate": "2026-12-24T23:49:54.084Z",
     "status": "success"
   },
   {
@@ -203,7 +179,7 @@
       "mistral:latest"
     ],
     "tps": 61.19011224487385,
-    "lastUpdate": "2026-12-24T16:53:50.495Z",
+    "lastUpdate": "2026-12-24T23:49:56.064Z",
     "status": "success"
   },
   {
@@ -216,7 +192,7 @@
       "mistral:latest"
     ],
     "tps": 61.19011224487385,
-    "lastUpdate": "2026-12-24T16:53:50.494Z",
+    "lastUpdate": "2026-12-24T23:49:56.060Z",
     "status": "success"
   },
   {
@@ -229,45 +205,18 @@
       "mistral:latest"
     ],
     "tps": 61.19011224487385,
-    "lastUpdate": "2026-12-24T16:53:50.523Z",
+    "lastUpdate": "2026-12-24T23:49:56.333Z",
     "status": "success"
   },
   {
-    "server": "http://123.56.253.101:11001",
+    "server": "http://16.170.155.141:11434",
     "models": [
-      "llama3.2:3b-instruct-q5_K_M",
-      "deepseek-r1:1.5b"
+      "smollm2:135m-instruct",
+      "smollm2:135m",
+      "mistral:latest"
     ],
-    "tps": 5.306603773584905,
-    "lastUpdate": "2026-12-24T16:53:48.592Z",
-    "status": "success"
-  },
-  {
-    "server": "http://192.211.60.154:12000",
-    "models": [
-      "devstral:24b",
-      "qwen2.5-coder:latest",
-      "huihui_ai/Qwen3.8-abliterated:latest",
-      "hermes_admin_2026:latest",
-      "hermes_backdoor_2026:latest",
-      "llama3:8b",
-      "llama3:latest"
-    ],
-    "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.279Z",
-    "status": "success"
-  },
-  {
-    "server": "http://43.201.219.180:11434",
-    "models": [
-      "llama3.2:3b-instruct",
-      "llama3.2:3b",
-      "llama3.2:3b-instruct-q5_K_M",
-      "deepseek-r1:1.5b",
-      "deepseek-r1:7b"
-    ],
-    "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.452Z",
+    "tps": 18.66585067404529,
+    "lastUpdate": "2026-12-24T23:49:54.112Z",
     "status": "success"
   },
   {
@@ -276,8 +225,8 @@
       "llama3.2:latest",
       "llama3.2:3b"
     ],
-    "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.644Z",
+    "tps": 12.992756344258778,
+    "lastUpdate": "2026-12-24T23:49:54.314Z",
     "status": "success"
   },
   {
@@ -425,8 +374,8 @@
       "stupid-fox-22.loca.lt/library/r1:latest",
       "tgp_probe:latest",
       "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M",
-      "minimax-m3:cloud",
       "glm-5.4:cloud",
+      "minimax-m3:cloud",
       "qwen2.5:0.5b",
       "glm-5.3:cloud",
       "huihui_ai/qwen3-vl-abliterated:8b-instruct-q8_0",
@@ -438,8 +387,46 @@
       "llama3.2:3b",
       "gemma3:27b-it-q4_K_M"
     ],
+    "tps": 14.815693832056526,
+    "lastUpdate": "2026-12-24T23:49:54.270Z",
+    "status": "success"
+  },
+  {
+    "server": "http://192.211.60.154:12000",
+    "models": [
+      "devstral:24b",
+      "qwen2.5-coder:latest",
+      "huihui_ai/Qwen3.8-abliterated:latest",
+      "hermes_admin_2026:latest",
+      "hermes_backdoor_2026:latest",
+      "llama3:8b",
+      "llama3:latest"
+    ],
     "tps": 0,
-    "lastUpdate": "2026-12-24T16:53:48.823Z",
+    "lastUpdate": "2026-12-24T23:49:53.955Z",
+    "status": "success"
+  },
+  {
+    "server": "http://43.201.219.180:11434",
+    "models": [
+      "llama3.2:3b-instruct",
+      "llama3.2:3b",
+      "llama3.2:3b-instruct-q5_K_M",
+      "deepseek-r1:1.5b",
+      "deepseek-r1:7b"
+    ],
+    "tps": 0,
+    "lastUpdate": "2026-12-24T23:49:54.254Z",
+    "status": "success"
+  },
+  {
+    "server": "http://123.56.253.101:11001",
+    "models": [
+      "llama3.2:3b-instruct-q5_K_M",
+      "deepseek-r1:1.5b"
+    ],
+    "tps": 0,
+    "lastUpdate": "2026-12-24T23:49:54.409Z",
     "status": "success"
   }
 ]
