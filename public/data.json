@@ -10,7 +10,7 @@
       "llama3.2:latest"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:58.729Z",
+    "lastUpdate": "2026-12-26T03:32:57.874Z",
     "status": "success"
   },
   {
@@ -29,7 +29,7 @@
       "gemma4:e4b"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:58.737Z",
+    "lastUpdate": "2026-12-26T03:32:58.003Z",
     "status": "success"
   },
   {
@@ -40,7 +40,7 @@
       "smollm2:135m"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:59.079Z",
+    "lastUpdate": "2026-12-26T03:32:58.193Z",
     "status": "success"
   },
   {
@@ -56,17 +56,7 @@
       "qwen2.5:latest"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:58.804Z",
-    "status": "success"
-  },
-  {
-    "server": "https://llama.ocus.top",
-    "models": [
-      "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M",
-      "hf.co/RaspizdAI/petuh-2.0-gguf:latest"
-    ],
-    "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:58.966Z",
+    "lastUpdate": "2026-12-26T03:32:58.079Z",
     "status": "success"
   },
   {
@@ -86,7 +76,17 @@
       "granite3.1-dense:8b"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:59.653Z",
+    "lastUpdate": "2026-12-26T03:32:58.780Z",
+    "status": "success"
+  },
+  {
+    "server": "https://llama.ocus.top",
+    "models": [
+      "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M",
+      "hf.co/RaspizdAI/petuh-2.0-gguf:latest"
+    ],
+    "tps": 0,
+    "lastUpdate": "2026-12-26T03:32:58.313Z",
     "status": "success"
   },
   {
@@ -102,7 +102,7 @@
       "qwen3:8b"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:59.009Z",
+    "lastUpdate": "2026-12-26T03:32:58.175Z",
     "status": "success"
   },
   {
@@ -113,14 +113,14 @@
       "103.249.201.108:9882/trigger/cfg:p",
       "huihui_ai/qwen3-coder-abliterated:30b-a3b-instruct-q4_K_M",
       "huihui_ai/Qwen3.8-abliterated:latest",
-      "huihui_ai/gemma-4-abliterated:26b",
-      "nomic-embed-text:latest",
-      "nomic-embed-text-v2-moe:latest",
       "huihui_ai/glm-4.7-flash-abliterated:latest",
+      "huihui_ai/gemma-4-abliterated:12b",
+      "huihui_ai/gemma-4-abliterated:26b",
+      "huihui_ai/gpt-oss-abliterated:latest",
+      "nomic-embed-text-v2-moe:latest",
+      "nomic-embed-text:latest",
       "huihui_ai/qwen3.5-abliterated:27b",
       "huihui_ai/qwen3.6-abliterated:27b",
-      "huihui_ai/gemma-4-abliterated:12b",
-      "huihui_ai/gpt-oss-abliterated:latest",
       "smollm2:135m",
       "llama3.2:latest",
       "laguna-xs-2.1:latest",
@@ -128,33 +128,22 @@
       "llama3.2:3b-instruct-q5_K_M",
       "llama3.1:8b"
     ],
-    "tps": 103.40293468707337,
-    "lastUpdate": "2026-12-25T23:37:58.795Z",
-    "status": "success"
-  },
-  {
-    "server": "http://16.170.155.141:11434",
-    "models": [
-      "smollm2:135m-instruct",
-      "smollm2:135m",
-      "mistral:latest"
-    ],
-    "tps": 21.878629623632133,
-    "lastUpdate": "2026-12-25T23:37:58.771Z",
+    "tps": 103.3654783025694,
+    "lastUpdate": "2026-12-26T03:32:58.058Z",
     "status": "success"
   },
   {
     "server": "http://3.64.124.222:11434",
     "models": [
       "llama3.2:1b-instruct",
-      "cve-urlpolicy-1789747839:latest",
       "cve-regexbypass-1789747839:latest",
-      "cve-39721-1789747838-4:latest",
-      "cve-39721-1789747838-2:latest",
-      "cve-39721-1789747834-0:latest",
+      "cve-urlpolicy-1789747839:latest",
       "cve-39721-1789747838-1:latest",
+      "cve-39721-1789747838-2:latest",
       "cve-39721-1789747838-3:latest",
+      "cve-39721-1789747838-4:latest",
       "llama3:latest",
+      "cve-39721-1789747834-0:latest",
       "qwen3.6:27b",
       "test_copy:latest",
       "leaktest:latest",
@@ -178,8 +167,8 @@
       "llama3.2:latest",
       "llama3.1:8b"
     ],
-    "tps": 36.74083571674314,
-    "lastUpdate": "2026-12-25T23:37:58.747Z",
+    "tps": 38.140436532155626,
+    "lastUpdate": "2026-12-26T03:32:58.026Z",
     "status": "success"
   },
   {
@@ -192,7 +181,7 @@
       "mistral:latest"
     ],
     "tps": 61.19011224487385,
-    "lastUpdate": "2026-12-25T23:38:00.729Z",
+    "lastUpdate": "2026-12-26T03:32:59.973Z",
     "status": "success"
   },
   {
@@ -205,7 +194,7 @@
       "mistral:latest"
     ],
     "tps": 61.19011224487385,
-    "lastUpdate": "2026-12-25T23:38:00.727Z",
+    "lastUpdate": "2026-12-26T03:32:59.984Z",
     "status": "success"
   },
   {
@@ -218,7 +207,18 @@
       "mistral:latest"
     ],
     "tps": 61.19011224487385,
-    "lastUpdate": "2026-12-25T23:38:01.014Z",
+    "lastUpdate": "2026-12-26T03:33:00.166Z",
+    "status": "success"
+  },
+  {
+    "server": "http://16.170.155.141:11434",
+    "models": [
+      "smollm2:135m-instruct",
+      "smollm2:135m",
+      "mistral:latest"
+    ],
+    "tps": 15.329364719964673,
+    "lastUpdate": "2026-12-26T03:32:58.027Z",
     "status": "success"
   },
   {
@@ -227,8 +227,8 @@
       "llama3.2:latest",
       "llama3.2:3b"
     ],
-    "tps": 12.634161202349306,
-    "lastUpdate": "2026-12-25T23:37:58.968Z",
+    "tps": 12.879864667999033,
+    "lastUpdate": "2026-12-26T03:32:58.212Z",
     "status": "success"
   },
   {
@@ -237,8 +237,8 @@
       "llama3.2:3b-instruct-q5_K_M",
       "deepseek-r1:1.5b"
     ],
-    "tps": 5.31600708800945,
-    "lastUpdate": "2026-12-25T23:37:59.070Z",
+    "tps": 5.126744517231558,
+    "lastUpdate": "2026-12-26T03:32:58.155Z",
     "status": "success"
   },
   {
@@ -253,7 +253,7 @@
       "llama3:latest"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:58.624Z",
+    "lastUpdate": "2026-12-26T03:32:57.803Z",
     "status": "success"
   },
   {
@@ -266,7 +266,7 @@
       "deepseek-r1:7b"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:58.925Z",
+    "lastUpdate": "2026-12-26T03:32:58.093Z",
     "status": "success"
   },
   {
@@ -414,8 +414,8 @@
       "stupid-fox-22.loca.lt/library/r1:latest",
       "tgp_probe:latest",
       "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF:Q4_K_M",
-      "minimax-m3:cloud",
       "glm-5.4:cloud",
+      "minimax-m3:cloud",
       "qwen2.5:0.5b",
       "glm-5.3:cloud",
       "huihui_ai/qwen3-vl-abliterated:8b-instruct-q8_0",
@@ -428,7 +428,7 @@
       "gemma3:27b-it-q4_K_M"
     ],
     "tps": 0,
-    "lastUpdate": "2026-12-25T23:37:58.938Z",
+    "lastUpdate": "2026-12-26T03:32:58.286Z",
     "status": "success"
   }
 ]
